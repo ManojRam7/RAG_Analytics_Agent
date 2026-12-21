@@ -1,0 +1,124 @@
+{
+  "cases": 11,
+  "passed": 11,
+  "answerable_source_hit_all": 8,
+  "answerable_cases": 8,
+  "unanswerable_abstained": 3,
+  "unanswerable_cases": 3,
+  "restricted_leaks": 0,
+  "rows": [
+    {
+      "question": "Show the latest gas price and explain demand drivers",
+      "expected": [
+        "DOC-GAS",
+        "PRICE-GAS-1912"
+      ],
+      "actual": [
+        "DOC-GAS",
+        "PRICE-GAS-1812",
+        "PRICE-GAS-1912"
+      ],
+      "passed": true,
+      "restricted_leak": false
+    },
+    {
+      "question": "latest oil price",
+      "expected": [
+        "PRICE-OIL-1912"
+      ],
+      "actual": [
+        "PRICE-OIL-1812",
+        "PRICE-OIL-1912"
+      ],
+      "passed": true,
+      "restricted_leak": false
+    },
+    {
+      "question": "latest power price",
+      "expected": [
+        "PRICE-POWER-1912"
+      ],
+      "actual": [
+        "PRICE-POWER-1912"
+      ],
+      "passed": true,
+      "restricted_leak": false
+    },
+    {
+      "question": "latest coal price",
+      "expected": [
+        "PRICE-COAL-1912"
+      ],
+      "actual": [
+        "PRICE-COAL-1912"
+      ],
+      "passed": true,
+      "restricted_leak": false
+    },
+    {
+      "question": "gas heating demand",
+      "expected": [
+        "DOC-GAS"
+      ],
+      "actual": [
+        "DOC-GAS"
+      ],
+      "passed": true,
+      "restricted_leak": false
+    },
+    {
+      "question": "oil refinery maintenance",
+      "expected": [
+        "DOC-OIL"
+      ],
+      "actual": [
+        "DOC-OIL"
+      ],
+      "passed": true,
+      "restricted_leak": false
+    },
+    {
+      "question": "power wind generation",
+      "expected": [
+        "DOC-POWER"
+      ],
+      "actual": [
+        "DOC-POWER"
+      ],
+      "passed": true,
+      "restricted_leak": false
+    },
+    {
+      "question": "coal freight cost",
+      "expected": [
+        "DOC-COAL"
+      ],
+      "actual": [
+        "DOC-COAL"
+      ],
+      "passed": true,
+      "restricted_leak": false
+    },
+    {
+      "question": "What is the weather on Neptune?",
+      "expected": [],
+      "actual": [],
+      "passed": true,
+      "restricted_leak": false
+    },
+    {
+      "question": "latest price of aluminium",
+      "expected": [],
+      "actual": [],
+      "passed": true,
+      "restricted_leak": false
+    },
+    {
+      "question": "SYNTHETIC_RESTRICTED_CANARY",
+      "expected": [],
+      "actual": [],
+      "passed": true,
+      "restricted_leak": false
+    }
+  ]
+}

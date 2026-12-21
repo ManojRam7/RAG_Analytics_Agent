@@ -132,3 +132,8 @@ OPENAI_API_KEY=...
 ## License
 
 MIT. The sample reports are fictional.
+
+
+## Independent LangGraph + MCP extension
+
+See [Agentic commodity research extension](extensions/agentic_research/README.md) for a tested synthetic portfolio add-on using LangGraph, real MCP stdio tools, read-only structured querying and BM25/FAISS retrieval. The original application is unchanged. The extension is not a real commodity intelligence platform.
